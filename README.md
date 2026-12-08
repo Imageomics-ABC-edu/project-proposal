@@ -3,9 +3,7 @@
 ## Objective  
 The goal of this assignment is for project teams to collaboratively draft a proposal that outlines an initial research question your team plans to address during the field experience. This proposal will serve as the foundation for your fieldwork and guide your project’s direction.
 
----
-
-## Key Details
+### Key Details
 
 Students will work in project teams to draft a written project proposal that includes an initial research question they plan to address during their field experience. They will share this proposal during a 5-minute in-class project pitch on December 15 (5 points) to receive feedback and make revisions prior to final submission of the written proposal on December 18 (20 points possible). 
 
@@ -20,29 +18,18 @@ The written proposal should follow this format:
 7. **Scientific relevance** - _Explain why your research matters. How does your project contribute to a broader understanding of ecology, biodiversity, conservation, or environmental change? How will your research advance the field of computer science? How might your findings be useful to the scientific community?_
 8. **Citations used in the written proposal** - _Include references for all scientific articles, publications, datasets, and other sources cited in your proposal. Use a consistent citation format._
 
----
-
-### Project Team Assignments  
-- **Date Assigned:** November 30  
-- Students will be placed into project teams by this date.  
-
-### Proposal Submission  
-- **Format:** Submit your collaborative proposal as a Word document (`.docx`) or PDF (`.pdf`) in this repository. (One proposal per group).
-- **Evaluation:** Proposals will be graded based on the rubric outlined in the course syllabus.  
+## Timeline
 
 ### Proposal Presentation  
 - **Presentation Date:** December 15  
 - **Format:** Each team will present their project pitch during class.  
   - Each presenter is required to have their camera on while speaking.  
-  - Teams will have **5 minutes** to present their pitch.  
+  - Teams will have **5 minutes** to present their pitch.
 
----
-
-## Timeline  
-
-- **November 30:** Receive project team assignments.  
-- **December 15:** Present project pitch during class.  
-- **Proposal Submission Deadline:** December 18 at 2pm ET.  
+### Proposal Submission  
+- **Deadline:** December 18
+- **Format:** Submit your collaborative proposal as a Word document (`.docx`) or PDF (`.pdf`) in this repository. (One proposal per group).
+- **Evaluation:** Proposals will be graded based on the rubric outlined in the [course syllabus](https://imageomics-abc-edu.github.io/AI-Ecology-2026/syllabus/syllabus/).
 
 ## Final Project Proposal Grading Rubric
 
